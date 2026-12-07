@@ -1,16 +1,11 @@
-## Hi there 👋
+# Lalit Narain Sharma
 
-<!--
-**lnsharma/lnsharma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Engineering leader and architect working on EDA software and AI-native engineering. Bengaluru, India.
+ 
+•⁠  ⁠20+ years building EDA tools (FPGA place-and-route, timing, low-power design) at QuickLogic, Synopsys, ANSYS/Apache and Sequence Design
+•⁠  ⁠Currently leading Aurora eFPGA software and AI-native engineering at QuickLogic
+•⁠  ⁠Building multi-agent AI systems that orchestrate deterministic tools
+ 
+Most of my work lives in private repositories.
+ 
+📫 [LinkedIn](https://linkedin.com/in/lnsharma)
